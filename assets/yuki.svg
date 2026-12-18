@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 100" width="1280" height="400" role="img" aria-labelledby="name desc">
+  <title id="name">Yuki • WebUwU</title>
+  <desc id="desc">A white kitten in lilac headphones typing on a heart-stamped laptop above a sea of pink clouds at dusk.</desc>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .shimmer {animation:twinkle 3s steps(4) infinite alternate}
+      .late {animation-delay:-2s}
+      .eyes {transform-origin:242px 45px;animation:blink 6s steps(1) infinite}
+      @keyframes twinkle { to {opacity:.28} }
+      @keyframes blink { 0%,96%,100% {transform:scaleY(1)} 97% {transform:scaleY(.16)} }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#292654"/><stop offset=".46" stop-color="#6258a3"/><stop offset=".8" stop-color="#b58ada"/><stop offset="1" stop-color="#ffbada"/>
+    </linearGradient>
+    <linearGradient id="sugar" x2="0" y2="1">
+      <stop stop-color="#fffcef"/><stop offset=".48" stop-color="#ffe7f9"/><stop offset=".49" stop-color="#ffcbea"/><stop offset="1" stop-color="#ffaedc"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="320" height="100" rx="6"/></clipPath>
+    <path id="star" d="M-1-4h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+    <path id="heart" d="M1 0h3v1h1v-1h3v1h1v3h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-3h1z"/>
+    <path id="cloud" d="M0 26v-5h7v-4h8v-3h6v-6h5v-4h6v-4h14v3h6v4h5v7h6v-3h9v3h6v6h8v3h6v3z"/>
+    <path id="letters" fill-rule="evenodd" d="M26 27h10v12h4v4h3v-4h4v-12h10v15h-4v5h-4v4h-3v12H36V51h-3v-4h-4v-5h-3z
+      M63 27h10v26h10V27h10v30h-4v4h-4v2H71v-2h-4v-4h-4z
+      M100 27h10v13h4v-4h4v-5h4v-4h10v9h-4v5h-5v7h5v5h4v10h-11v-5h-4v-5h-4v-4h-3v14h-10z
+      M139 27h20v8h-5v20h5v8h-20v-8h5V35h-5z"/>
+  </defs>
+  <g clip-path="url(#frame)" shape-rendering="crispEdges">
+    <rect width="320" height="100" fill="url(#sky)"/>
+    <g fill="#cfdcff" opacity=".8">
+      <path d="M9 34h1v1H9zM22 8h2v2h-2zM46 20h1v1h-1zM66 8h1v1h-1zM108 18h2v2h-2zM137 9h1v1h-1zM155 16h1v1h-1zM180 31h2v2h-2zM191 8h1v1h-1zM215 13h1v1h-1zM275 6h2v2h-2zM309 33h2v2h-2zM281 41h1v1h-1zM172 61h2v2h-2zM125 74h1v1h-1zM36 72h2v2h-2zM16 53h1v1h-1z"/>
+    </g>
+    <g fill="#fff6bb" class="shimmer">
+      <use xlink:href="#star" x="14" y="21"/><use xlink:href="#star" x="175" y="14"/><use xlink:href="#star" x="291" y="49"/>
+    </g>
+    <g fill="#a9eeff" class="shimmer late">
+      <use xlink:href="#star" x="55" y="12"/><use xlink:href="#star" x="167" y="48"/><use xlink:href="#star" x="202" y="28"/>
+    </g>
+    <path fill="#fff3ba" d="M293 8h4v3h-4v4h-3v8h3v3h4v2h7v-2h3v3h-3v3h-4v2h-10v-2h-4v-4h-3V16h3v-4h3v-2h4z"/>
+    <use xlink:href="#star" x="303" y="15" fill="#ffb9e8" class="shimmer"/>
+    <g fill="#9fcaff" opacity=".36">
+      <use xlink:href="#cloud" x="-54" y="51"/><use xlink:href="#cloud" x="134" y="57"/><use xlink:href="#cloud" x="268" y="47"/>
+    </g>
+    <g fill="#fdcfec">
+      <use xlink:href="#cloud" x="-32" y="69"/><use xlink:href="#cloud" x="109" y="73"/><use xlink:href="#cloud" x="272" y="65"/>
+    </g>
+    <g fill="#ceaff1">
+      <use xlink:href="#cloud" x="-32" y="73"/><use xlink:href="#cloud" x="109" y="77"/><use xlink:href="#cloud" x="272" y="69"/>
+    </g>
+    <!-- Hand-lettered sign -->
+    <g stroke="#362755" stroke-width="4">
+      <use xlink:href="#letters" y="4" fill="#362755"/>
+      <use xlink:href="#letters" fill="#362755"/>
+    </g>
+    <use xlink:href="#letters" y="3" fill="#b46bbb"/>
+    <use xlink:href="#letters" fill="url(#sugar)"/>
+    <path fill="white" d="M28 29h5v2h-5zM65 29h5v2h-5zM102 29h5v2h-5zM141 29h5v2h-5z"/>
+    <path d="M50 78h12l3-4 4 9 4-6h7m25 0h7l3-4 4 9 4-5h12" stroke="#fff1fd" fill="none" stroke-width="1.5"/>
+    <use xlink:href="#heart" transform="translate(86 72) scale(1.4)" fill="#fff1fd"/>
+    <!-- Desk, tail and headphone band -->
+    <path fill="#372958" d="M175 80h123v20H175z"/>
+    <path fill="#ecadce" d="M178 82h117v5H178z"/>
+    <path fill="#9379c6" d="M178 89h117v11H178z"/>
+    <path id="tail" d="M255 73h19v-4h4v-8h3v-3h6v3h3v9h-3v5h-5v4h-27z" fill="#ffeaf4" stroke="#382951" stroke-width="2"/>
+    <path fill="#dfc5ee" d="M275 75h7v-4h5v-5h2v4h-3v4h-5v4h-6z"/>
+    <path fill="#a597ed" stroke="#382951" stroke-width="2" d="M209 47V29h5v-9h7v-5h9v-4h22v4h9v5h7v9h5v18h-6V31h-5v-8h-8v-4h-25v4h-9v8h-5v16z"/>
+    <!-- Kitten -->
+    <path fill="#ffacd4" stroke="#382951" stroke-width="2" d="M224 59h32v4h7v6h4v10h-43z"/>
+    <path fill="#fff5f4" stroke="#382951" stroke-width="2" d="M214 38V16h6v3h5v4h5v3h21v-3h5v-4h5v-3h6v22h4v16h-4v5h-6v4h-40v-4h-7v-5h-4V38z"/>
+    <path fill="#ffa8ca" d="M217 23h3v3h4v3h-3v3h-4zM264 23h-3v3h-4v3h3v3h4z"/>
+    <path fill="#e1cfef" d="M220 55h5v3h31v-2h6v-4h5v6h-7v4h-38v-4h-2zM233 27h4v5h-4zM240 27h4v3h-4z"/>
+    <g class="eyes" fill="#352646"><path d="M226 39h5v8h-5zM250 39h5v8h-5z"/><path fill="white" d="M226 39h2v2h-2zM250 39h2v2h-2z"/></g>
+    <path fill="#ffb3cf" d="M221 48h8v3h-8zM252 48h8v3h-8z"/>
+    <path fill="none" stroke="#352646" stroke-width="2" d="M235 47v3h4v-2h3v2h4v-3"/>
+    <g stroke="#382951" stroke-width="2" fill="#ad9cf9">
+      <path d="M207 35h9v20h-9v-3h-3V38h3zM265 35h9v3h3v14h-3v3h-9z"/>
+      <path fill="#fcb3dd" d="M262 31h5v4h6v-4h5v10h-5v-2h-6v2h-5z"/>
+    </g>
+    <path fill="#b5ecff" d="M207 40h3v9h-3zM271 44h3v6h-3z"/>
+    <path fill="#fff4fa" stroke="#382951" stroke-width="2" d="M247 78v-6h4v-3h8v3h3v6z"/>
+    <!-- Laptop -->
+    <path fill="#95cef6" stroke="#382951" stroke-width="2" d="M183 51h46l7 25h19v4h-65z"/>
+    <path fill="#b8afff" d="M185 54h42l6 21h-42z"/>
+    <path fill="#eadfff" d="M187 54h36v2h-36zM192 77h61v2h-61z"/>
+    <use xlink:href="#heart" transform="translate(203 60) scale(1.25)" fill="#fff7f9"/>
+    <g fill="#fff0f8">
+      <use xlink:href="#cloud" x="-4" y="84"/><use xlink:href="#cloud" x="44" y="91"/><use xlink:href="#cloud" x="91" y="89"/><use xlink:href="#cloud" x="143" y="85"/><use xlink:href="#cloud" x="246" y="84"/>
+    </g>
+    <path fill="#ffdeef" d="M0 95h24v-4h19v4h13v5H0zM159 100v-4h15v-5h15v5h14v4zM270 100v-5h11v-4h13v4h26v5z"/>
+  </g>
+</svg>

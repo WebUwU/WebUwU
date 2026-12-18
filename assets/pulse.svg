@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="224" viewBox="0 0 648 224">
+<title>WebUwU · default branch commits by author date in UTC</title>
+<desc>All-time counts. Each strip shows daily commit totals ending on that project's last active day. Empty squares mean zero.</desc>
+<rect width="648" height="224" rx="22" fill="#201e36"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="20" fill="#ede5ff">
+<path fill="#ffb5d8" d="M27 21h5v-4h7v4h5v-4h7v4h5v9h-5v5h-5v5h-9v-5h-5v-5h-5z"/>
+<text x="73" y="36" font-weight="bold" letter-spacing="2">PROJECT PULSE</text>
+<path d="M296 29h32l7-9 10 18 12-29 10 20h42" stroke="#bfa9fa" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="620" y="35" text-anchor="end" fill="#cbc2e7" font-size="17">ALL TIME / UTC</text>
+<path d="M26 54h596M26 134h596" stroke="#45405f"/>
+<g transform="translate(0 62)">
+<text x="26" y="29" fill="#ffb5d8" font-weight="bold">clutchcards</text>
+<text x="26" y="58">14 commits / 3 active days</text>
+<rect x="373" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="409" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="445" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="481" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="517" y="7" width="31" height="31" rx="8" fill="#ffb5d8"/>
+<text x="532.5" y="29" text-anchor="middle" fill="#221d38" font-size="16" font-weight="bold">7</text>
+<rect x="553" y="7" width="31" height="31" rx="8" fill="#ffb5d8"/>
+<text x="568.5" y="29" text-anchor="middle" fill="#221d38" font-size="16" font-weight="bold">5</text>
+<rect x="589" y="7" width="31" height="31" rx="8" fill="#ffb5d8"/>
+<text x="604.5" y="29" text-anchor="middle" fill="#221d38" font-size="16" font-weight="bold">2</text>
+<text x="620" y="61" text-anchor="end" font-size="17">7 days to 2026-06-16</text></g>
+<g transform="translate(0 143)">
+<text x="26" y="29" fill="#a8ddff" font-weight="bold">heartbeat-for-discord</text>
+<text x="26" y="58">3 commits / 1 active day</text>
+<rect x="373" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="409" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="445" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="481" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="517" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="553" y="7" width="31" height="31" rx="8" fill="#393653"/>
+<rect x="589" y="7" width="31" height="31" rx="8" fill="#a8ddff"/>
+<text x="604.5" y="29" text-anchor="middle" fill="#221d38" font-size="16" font-weight="bold">3</text>
+<text x="620" y="61" text-anchor="end" font-size="17">7 days to 2026-02-19</text></g>
+</g></svg>
