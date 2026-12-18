@@ -1,4 +1,4 @@
-name: Project pulse
+name: Pixel garden
 on:
   schedule:
     - cron: '27 6 * * 1'
@@ -14,12 +14,12 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - run: python3 scripts/pulse.py
+      - run: python3 scripts/profile.py
       - name: Save changed statistics only
         run: |
-          git add -- assets/pulse.svg
+          git add -- README.md assets/garden
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh project pulse'
+          git commit -m 'Refresh public profile cards'
           git push

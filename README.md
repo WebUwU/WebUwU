@@ -1,23 +1,18 @@
 <img src="./assets/yuki.svg" width="100%" alt="Yuki — a little pixel cat at a laptop under a pastel night sky">
 
-### もしもし、I'm Yuki ♡
+<p align="center">
+  <b>₍^. .^₎  hi, i'm yuki ♡</b><br>
+  <sub>femboy dev · tiny paws · one more tiny fix before bed</sub>
+</p>
 
-I’m a femboy dev who put a heartbeat in Discord. Now I have two ways to tell when a match gets intense.
+<p align="center"><img width="92%" src="./assets/garden/tools.svg" alt="python, typescript, c++, javascript, html"></p>
 
-**[Heartbeat Presence](https://github.com/WebUwU/heartbeat-for-discord)** · Python<br>
-A tiny bridge between Pulsoid and Discord. It listens for beats over a WebSocket and changes the emoji in Rich Presence as the BPM climbs.
+<p align="center"><a href="https://github.com/WebUwU/heartbeat-for-discord"><img width="49%" src="./assets/garden/heartbeat.svg" alt="heartbeat · pulsoid → discord"></a> <a href="https://github.com/MafiaHub/MafiaNet/pull/206"><img width="49%" src="./assets/garden/network.svg" alt="mafianet · pr #206 · open"></a></p>
 
-**[Ascendant Cards](https://github.com/WebUwU/clutchcards)** · TypeScript<br>
-Open a pack, collect cards, trade on the market. The tricky bit lives behind the shop window. The server keeps track of who owns what and how much they can spend.
+<p align="center"><sub>✧ &nbsp; also casting spells in <a href="https://github.com/arcane-mp/foundations/pull/89">foundations #89</a> · open</sub></p>
 
-**[MafiaNet · pull request #206](https://github.com/MafiaHub/MafiaNet/pull/206)** · C++<br>
-What happens when a whole crowd enters one room? I proposed a change to cut repeated heap allocations in the server’s interest grid and replication passes.
+<img width="100%" src="./assets/garden/stats.svg" alt="63 contributions in the last year · 15 stars on public original repos · 0 merged and 2 open public prs">
 
-<img src="./assets/pulse.svg" width="100%" alt="My default-branch commits and active UTC days for the two featured projects. Each seven-day strip ends on my last commit there.">
+<img width="100%" src="./assets/garden/year.svg" alt="public contributions from 2025-12-14 to 2026-12-18 · 11 active days">
 
-<details>
-<summary>How the pulse works</summary>
-
-[This little Python script](https://github.com/WebUwU/WebUwU/blob/main/scripts/pulse.py) reads public GitHub data once a week. Each row counts commits GitHub attributes to WebUwU on that project's default branch. The seven squares show the week ending on my last commit there, so you can see a burst of work even after the project goes quiet.
-
-</details>
+<p align="center"><sub>♡ &nbsp; <a href="https://github.com/WebUwU/WebUwU/blob/main/scripts/profile.py">grown from public github data</a> · weekly · 2026-12-18</sub></p>
