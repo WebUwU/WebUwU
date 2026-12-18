@@ -11,7 +11,7 @@
 
 <p align="center"><sub>✧ &nbsp; also casting spells in <a href="https://github.com/arcane-mp/foundations/pull/89">foundations #89</a> · open</sub></p>
 
-<img width="100%" src="./assets/garden/stats.svg" alt="63 contributions in the last year · 15 stars on public original repos · 0 merged and 2 open public prs">
+<img width="100%" src="./assets/garden/stats.svg" alt="64 contributions in the last year · 15 stars on public original repos · 0 merged and 2 open public prs">
 
 <img width="100%" src="./assets/garden/year.svg" alt="public contributions from 2025-12-14 to 2026-12-18 · 11 active days">
 
